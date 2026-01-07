@@ -35,7 +35,6 @@ Watson provides a unified interface for multiple calendar providers. Click a ser
 Security is the core of Watson’s architecture. Watson is designed to be **local-first**, meaning your credentials never leave your machine and are never stored in plain text.
 
 * **[[Security Model]]**: A deep dive into **XChaCha20-Poly1305** and our encryption implementation.
-* **[[Credential Management]]**: How the master key system allows for unattended background refreshes without relying on OS-specific keyrings.
 * **[[Data Privacy]]**: We do not track you. Watson connects directly to your providers; no telemetry or data is ever sent to external servers.
 
 ---
