@@ -1,5 +1,3 @@
-# Google Calendar Setup
-
 *Status: Implementation complete. Currently pending Google Application Verification.*
 
 Google integration uses OAuth 2.0 for secure access without sharing your primary password.
