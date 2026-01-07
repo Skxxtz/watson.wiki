@@ -1,6 +1,6 @@
-# iCloud Setup
-
 Watson connects to iCloud via the CalDAV protocol. For security, Apple requires the use of an **App-Specific Password**.
+
+# Configuration
 
 ## 1. Generate an App-Specific Password
 1. Sign in to [appleid.apple.com](https://appleid.apple.com).
