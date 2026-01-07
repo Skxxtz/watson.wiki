@@ -1,7 +1,3 @@
-*Status: Implementation complete. Currently pending Google Application Verification.*
-
-Google integration uses OAuth 2.0 for secure access without sharing your primary password.
-
 # Configuration
 
 1. Run `watson auth` and select **Google**.
