@@ -18,6 +18,36 @@ If you are new to Watson, follow these steps to get your dashboard up and runnin
 
 ---
 
+## Modules
+### [[Calendar]]
+Generates a calendar widget for today, showing upcoming events.
+
+### [[Clock]]
+Generates a clock widget. Different time zones can be configured.
+
+### [[Battery]]
+An indicator widget showing the current battery load and load status.
+
+### [[Buttons]]
+A configurable solution for several system-level tasks, inlcuding wifi, bluetooth, power save, and do not disturb.
+
+### [[Sliders]]
+A configurable solution for argument-based system tasks, including volume control, and display brightness control.
+
+### [[Row]]
+A layout container, allocating its children horizontally.
+
+### [[Column]]
+A layout container, allocating its children vertically.
+
+### [[Spacer]]
+A layout widget, taking as much place as it can to move other widgets to start or end of a container.
+
+### [[Separator]]
+A horizontal line, similar to the HTML `<hr>`.
+
+---
+
 ## ☁️ Supported Calendar Services
 
 Watson provides a unified interface for multiple calendar providers. Click a service below to view specific setup instructions:
